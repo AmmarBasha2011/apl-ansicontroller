@@ -1,20 +1,20 @@
 {
-  "name": "ansicontroller",
-  "package": "ANSIController",
-  "version": "1.0.0",
-  "title": "مكتبة ansicontroller للغة APL",
-  "description": "مكتبة ANSIController للغة APL. كلمات عربية للغة APL تلف حزمة ANSIController.",
-  "entry": "ansicontroller_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ANSIController"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansicontroller"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansicontroller"
+ "name": "ansicontroller",
+ "package": "ANSIController",
+ "version": "1.0.0",
+ "title": "مكتبة ansicontroller للغة APL",
+ "description": "تلوين نص الطرفية وتنسيقه بأسماء عربية: الطباعة، وأشرطة التقدم، وعرض النتائج.",
+ "entry": "ansicontroller_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ANSIController"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansicontroller"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansicontroller"
 }
